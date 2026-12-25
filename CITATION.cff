@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Bu projeye atıf yaparken lütfen aşağıdaki bilgileri kullanın. / Please cite this project as below."
+type: software
+title: "gs-website"
+authors:
+  - family-names: "Yağmur"
+    given-names: "Alperen"
+    alias: "Nereplaa"
+repository-code: "https://github.com/Nereplaa/gs-website"
+license-url: "https://github.com/Nereplaa/gs-website/blob/main/LICENSE"
